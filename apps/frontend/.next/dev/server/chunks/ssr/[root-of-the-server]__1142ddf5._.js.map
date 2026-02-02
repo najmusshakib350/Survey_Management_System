@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 26, "column": 0}, "map": {"version":3,"sources":["file:///E:/Application%20Code/Innospace/apps/frontend/src/app/dashboard/admin/page.tsx"],"sourcesContent":["export default function AdminDashboard() {\r\n  return (\r\n    <div className=\"flex justify-center items-center\">Admin Dashboard</div>\r\n  );\r\n}\r\n"],"names":[],"mappings":";;;;;;AAAe,SAAS;IACtB,qBACE,iYAAC;QAAI,WAAU;kBAAmC;;;;;;AAEtD"}}]
+}

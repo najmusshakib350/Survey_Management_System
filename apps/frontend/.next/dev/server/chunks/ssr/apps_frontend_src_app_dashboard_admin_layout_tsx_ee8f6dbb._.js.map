@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///E:/Application%20Code/Innospace/apps/frontend/src/app/dashboard/admin/layout.tsx"],"sourcesContent":["import { ReactNode } from \"react\";\r\nimport DashboardWrapper from \"@/src/components/common/DashboardWrapper\";\r\nimport { getServerSession } from \"next-auth/next\";\r\nimport { authOptions } from \"@/src/app/api/auth/[...nextauth]/route\";\r\nimport { Session } from \"next-auth\";\r\n\r\ninterface AdminLayoutProps {\r\n  children: ReactNode;\r\n}\r\n\r\nexport default async function AdminLayout({ children }: AdminLayoutProps) {\r\n  const session: Session | null = await getServerSession(authOptions);\r\n  let role: string = \"ADMIN\";\r\n\r\n  if (session) {\r\n    role = session.user.role;\r\n  }\r\n\r\n  return <>{children}</>;\r\n}\r\n"],"names":[],"mappings":";;;;;AAEA;AACA;;;;AAOe,eAAe,YAAY,EAAE,QAAQ,EAAoB;IACtE,MAAM,UAA0B,MAAM,IAAA,iSAAgB,EAAC,2LAAW;IAClE,IAAI,OAAe;IAEnB,IAAI,SAAS;QACX,OAAO,QAAQ,IAAI,CAAC,IAAI;IAC1B;IAEA,qBAAO;kBAAG;;AACZ"}}]
+}

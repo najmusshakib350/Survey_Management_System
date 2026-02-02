@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 22, "column": 0}, "map": {"version":3,"sources":["file:///E:/Application%20Code/Innospace/apps/frontend/src/app/dashboard/admin/page.tsx"],"sourcesContent":["import { getServerSession } from \"next-auth/next\";\r\nimport { authOptions } from \"@/src/app/api/auth/[...nextauth]/route\";\r\nimport { Session } from \"next-auth\";\r\nimport { redirect } from \"next/navigation\";\r\n\r\nexport default async function AdminDashboard() {\r\n  const session: Session | null = await getServerSession(authOptions);\r\n  if (!session) {\r\n    redirect(\"/auth/sign-in\");\r\n  }\r\n\r\n  if (session.user.role === \"OFFICER\") {\r\n    redirect(\"/dashboard/officer\");\r\n  }\r\n\r\n  return (\r\n    <div className=\"flex justify-center items-center\">Admin Dashboard</div>\r\n  );\r\n}\r\n"],"names":[],"mappings":";;;;;AAAA;AACA;AAEA;AAAA;;;;;AAEe,eAAe;IAC5B,MAAM,UAA0B,MAAM,IAAA,iSAAgB,EAAC,2LAAW;IAClE,IAAI,CAAC,SAAS;QACZ,IAAA,oVAAQ,EAAC;IACX;IAEA,IAAI,QAAQ,IAAI,CAAC,IAAI,KAAK,WAAW;QACnC,IAAA,oVAAQ,EAAC;IACX;IAEA,qBACE,iYAAC;QAAI,WAAU;kBAAmC;;;;;;AAEtD"}}]
+}

@@ -1,0 +1,16 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/auth/[...nextauth]/route": "/api/auth/[...nextauth]",
+  "/api/auth/logout/route": "/api/auth/logout",
+  "/auth/sign-in/page": "/auth/sign-in",
+  "/auth/sign-up/page": "/auth/sign-up",
+  "/dashboard/admin/field/create/page": "/dashboard/admin/field/create",
+  "/dashboard/admin/page": "/dashboard/admin",
+  "/dashboard/admin/survey/create/page": "/dashboard/admin/survey/create",
+  "/dashboard/admin/survey/edit/[id]/page": "/dashboard/admin/survey/edit/[id]",
+  "/dashboard/admin/survey/page": "/dashboard/admin/survey",
+  "/dashboard/officer/page": "/dashboard/officer",
+  "/favicon.ico/route": "/favicon.ico",
+  "/page": "/"
+}

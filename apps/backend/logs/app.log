@@ -1,0 +1,709 @@
+2026-02-01 09:48:53 [INFO] Starting Nest application...
+2026-02-01 09:48:53 [INFO] PrismaModule dependencies initialized
+2026-02-01 09:48:53 [INFO] PassportModule dependencies initialized
+2026-02-01 09:48:53 [INFO] ConfigHostModule dependencies initialized
+2026-02-01 09:48:53 [INFO] JwtModule dependencies initialized
+2026-02-01 09:48:53 [INFO] AppModule dependencies initialized
+2026-02-01 09:48:53 [INFO] ConfigModule dependencies initialized
+2026-02-01 09:48:53 [INFO] AuthModule dependencies initialized
+2026-02-01 09:48:53 [INFO] SurveyModule dependencies initialized
+2026-02-01 09:48:53 [INFO] AppController {/}:
+2026-02-01 09:48:53 [INFO] Mapped {/, GET} route
+2026-02-01 09:48:53 [INFO] AuthController {/auth}:
+2026-02-01 09:48:53 [INFO] Mapped {/auth/signup, POST} route
+2026-02-01 09:48:53 [INFO] Mapped {/auth/signin, POST} route
+2026-02-01 09:48:53 [INFO] SurveyController {/surveys}:
+2026-02-01 09:48:53 [INFO] Mapped {/surveys/admin, POST} route
+2026-02-01 09:48:53 [INFO] Mapped {/surveys/admin/:id, PATCH} route
+2026-02-01 09:48:53 [INFO] Mapped {/surveys/admin, GET} route
+2026-02-01 09:48:53 [INFO] Mapped {/surveys/admin/:surveyId/fields, POST} route
+2026-02-01 09:48:53 [INFO] Mapped {/surveys/admin/fields/:fieldId, PATCH} route
+2026-02-01 09:48:53 [INFO] Mapped {/surveys/admin/fields/:fieldId, DELETE} route
+2026-02-01 09:48:53 [INFO] Mapped {/surveys/admin/:surveyId/submissions, GET} route
+2026-02-01 09:48:53 [INFO] Mapped {/surveys, GET} route
+2026-02-01 09:48:53 [INFO] Mapped {/surveys/:surveyId/submit, POST} route
+2026-02-01 09:48:54 [INFO] Nest application successfully started
+2026-02-01 09:54:02 [INFO] Starting Nest application...
+2026-02-01 09:54:02 [INFO] PrismaModule dependencies initialized
+2026-02-01 09:54:02 [INFO] PassportModule dependencies initialized
+2026-02-01 09:54:02 [INFO] ConfigHostModule dependencies initialized
+2026-02-01 09:54:02 [INFO] JwtModule dependencies initialized
+2026-02-01 09:54:02 [INFO] AppModule dependencies initialized
+2026-02-01 09:54:02 [INFO] ConfigModule dependencies initialized
+2026-02-01 09:54:02 [INFO] AuthModule dependencies initialized
+2026-02-01 09:54:02 [INFO] SurveyModule dependencies initialized
+2026-02-01 09:54:02 [INFO] AppController {/}:
+2026-02-01 09:54:02 [INFO] Mapped {/, GET} route
+2026-02-01 09:54:02 [INFO] AuthController {/auth}:
+2026-02-01 09:54:02 [INFO] Mapped {/auth/signup, POST} route
+2026-02-01 09:54:02 [INFO] Mapped {/auth/signin, POST} route
+2026-02-01 09:54:03 [INFO] SurveyController {/surveys}:
+2026-02-01 09:54:03 [INFO] Mapped {/surveys/admin, POST} route
+2026-02-01 09:54:03 [INFO] Mapped {/surveys/admin/:id, PATCH} route
+2026-02-01 09:54:03 [INFO] Mapped {/surveys/admin, GET} route
+2026-02-01 09:54:03 [INFO] Mapped {/surveys/admin/:surveyId/fields, POST} route
+2026-02-01 09:54:03 [INFO] Mapped {/surveys/admin/fields/:fieldId, PATCH} route
+2026-02-01 09:54:03 [INFO] Mapped {/surveys/admin/fields/:fieldId, DELETE} route
+2026-02-01 09:54:03 [INFO] Mapped {/surveys/admin/:surveyId/submissions, GET} route
+2026-02-01 09:54:03 [INFO] Mapped {/surveys, GET} route
+2026-02-01 09:54:03 [INFO] Mapped {/surveys/:surveyId/submit, POST} route
+2026-02-01 09:54:03 [INFO] Nest application successfully started
+2026-02-01 09:56:45 [INFO] Starting Nest application...
+2026-02-01 09:56:45 [INFO] PrismaModule dependencies initialized
+2026-02-01 09:56:45 [INFO] PassportModule dependencies initialized
+2026-02-01 09:56:45 [INFO] ConfigHostModule dependencies initialized
+2026-02-01 09:56:45 [INFO] JwtModule dependencies initialized
+2026-02-01 09:56:45 [INFO] AppModule dependencies initialized
+2026-02-01 09:56:45 [INFO] ConfigModule dependencies initialized
+2026-02-01 09:56:45 [INFO] AuthModule dependencies initialized
+2026-02-01 09:56:45 [INFO] SurveyModule dependencies initialized
+2026-02-01 09:56:45 [INFO] AppController {/}:
+2026-02-01 09:56:45 [INFO] Mapped {/, GET} route
+2026-02-01 09:56:45 [INFO] AuthController {/auth}:
+2026-02-01 09:56:45 [INFO] Mapped {/auth/signup, POST} route
+2026-02-01 09:56:45 [INFO] Mapped {/auth/signin, POST} route
+2026-02-01 09:56:45 [INFO] SurveyController {/surveys}:
+2026-02-01 09:56:45 [INFO] Mapped {/surveys/admin, POST} route
+2026-02-01 09:56:45 [INFO] Mapped {/surveys/admin/:id, PATCH} route
+2026-02-01 09:56:45 [INFO] Mapped {/surveys/admin, GET} route
+2026-02-01 09:56:45 [INFO] Mapped {/surveys/admin/:surveyId/fields, POST} route
+2026-02-01 09:56:45 [INFO] Mapped {/surveys/admin/fields/:fieldId, PATCH} route
+2026-02-01 09:56:45 [INFO] Mapped {/surveys/admin/fields/:fieldId, DELETE} route
+2026-02-01 09:56:45 [INFO] Mapped {/surveys/admin/:surveyId/submissions, GET} route
+2026-02-01 09:56:45 [INFO] Mapped {/surveys, GET} route
+2026-02-01 09:56:45 [INFO] Mapped {/surveys/:surveyId/submit, POST} route
+2026-02-01 09:56:45 [INFO] Nest application successfully started
+2026-02-01 10:02:16 [INFO] Starting Nest application...
+2026-02-01 10:02:16 [INFO] PrismaModule dependencies initialized
+2026-02-01 10:02:16 [INFO] PassportModule dependencies initialized
+2026-02-01 10:02:16 [INFO] ConfigHostModule dependencies initialized
+2026-02-01 10:02:16 [INFO] JwtModule dependencies initialized
+2026-02-01 10:02:16 [INFO] AppModule dependencies initialized
+2026-02-01 10:02:16 [INFO] ConfigModule dependencies initialized
+2026-02-01 10:02:16 [INFO] AuthModule dependencies initialized
+2026-02-01 10:02:16 [INFO] SurveyModule dependencies initialized
+2026-02-01 10:02:16 [INFO] AppController {/}:
+2026-02-01 10:02:16 [INFO] Mapped {/, GET} route
+2026-02-01 10:02:16 [INFO] AuthController {/auth}:
+2026-02-01 10:02:16 [INFO] Mapped {/auth/signup, POST} route
+2026-02-01 10:02:16 [INFO] Mapped {/auth/signin, POST} route
+2026-02-01 10:02:16 [INFO] SurveyController {/surveys}:
+2026-02-01 10:02:16 [INFO] Mapped {/surveys/admin, POST} route
+2026-02-01 10:02:16 [INFO] Mapped {/surveys/admin/:id, PATCH} route
+2026-02-01 10:02:16 [INFO] Mapped {/surveys/admin, GET} route
+2026-02-01 10:02:16 [INFO] Mapped {/surveys/admin/:surveyId/fields, POST} route
+2026-02-01 10:02:16 [INFO] Mapped {/surveys/admin/fields/:fieldId, PATCH} route
+2026-02-01 10:02:16 [INFO] Mapped {/surveys/admin/fields/:fieldId, DELETE} route
+2026-02-01 10:02:16 [INFO] Mapped {/surveys/admin/:surveyId/submissions, GET} route
+2026-02-01 10:02:16 [INFO] Mapped {/surveys, GET} route
+2026-02-01 10:02:16 [INFO] Mapped {/surveys/:surveyId/submit, POST} route
+2026-02-01 10:02:16 [INFO] Nest application successfully started
+2026-02-01 10:02:27 [INFO] Attempting signin for email=shakibnn350@gmail.com
+2026-02-01 10:02:27 [WARN] Signin failed: user not found email=shakibnn350@gmail.com
+2026-02-01 10:02:27 [INFO] POST /auth/signin 401 - 143ms
+2026-02-01 10:07:24 [INFO] Starting Nest application...
+2026-02-01 10:07:24 [INFO] PrismaModule dependencies initialized
+2026-02-01 10:07:24 [INFO] PassportModule dependencies initialized
+2026-02-01 10:07:24 [INFO] ConfigHostModule dependencies initialized
+2026-02-01 10:07:24 [INFO] JwtModule dependencies initialized
+2026-02-01 10:07:24 [INFO] AppModule dependencies initialized
+2026-02-01 10:07:24 [INFO] ConfigModule dependencies initialized
+2026-02-01 10:07:24 [INFO] AuthModule dependencies initialized
+2026-02-01 10:07:24 [INFO] SurveyModule dependencies initialized
+2026-02-01 10:07:24 [INFO] AppController {/}:
+2026-02-01 10:07:24 [INFO] Mapped {/, GET} route
+2026-02-01 10:07:24 [INFO] AuthController {/auth}:
+2026-02-01 10:07:24 [INFO] Mapped {/auth/signup, POST} route
+2026-02-01 10:07:24 [INFO] Mapped {/auth/signin, POST} route
+2026-02-01 10:07:24 [INFO] SurveyController {/surveys}:
+2026-02-01 10:07:24 [INFO] Mapped {/surveys/admin, POST} route
+2026-02-01 10:07:24 [INFO] Mapped {/surveys/admin/:id, PATCH} route
+2026-02-01 10:07:24 [INFO] Mapped {/surveys/admin, GET} route
+2026-02-01 10:07:24 [INFO] Mapped {/surveys/admin/:surveyId/fields, POST} route
+2026-02-01 10:07:24 [INFO] Mapped {/surveys/admin/fields/:fieldId, PATCH} route
+2026-02-01 10:07:24 [INFO] Mapped {/surveys/admin/fields/:fieldId, DELETE} route
+2026-02-01 10:07:24 [INFO] Mapped {/surveys/admin/:surveyId/submissions, GET} route
+2026-02-01 10:07:24 [INFO] Mapped {/surveys, GET} route
+2026-02-01 10:07:24 [INFO] Mapped {/surveys/:surveyId/submit, POST} route
+2026-02-01 10:07:24 [INFO] Nest application successfully started
+2026-02-01 10:07:29 [INFO] Attempting signin for email=shakibnn350@gmail.com
+2026-02-01 10:07:29 [WARN] Signin failed: user not found email=shakibnn350@gmail.com
+2026-02-01 10:07:29 [INFO] POST /auth/signin 401 - 133ms
+2026-02-01 10:16:29 [INFO] Starting Nest application...
+2026-02-01 10:16:29 [INFO] PrismaModule dependencies initialized
+2026-02-01 10:16:29 [INFO] PassportModule dependencies initialized
+2026-02-01 10:16:29 [INFO] ConfigHostModule dependencies initialized
+2026-02-01 10:16:29 [INFO] JwtModule dependencies initialized
+2026-02-01 10:16:29 [INFO] AppModule dependencies initialized
+2026-02-01 10:16:29 [INFO] ConfigModule dependencies initialized
+2026-02-01 10:16:29 [INFO] AuthModule dependencies initialized
+2026-02-01 10:16:29 [INFO] SurveyModule dependencies initialized
+2026-02-01 10:16:29 [INFO] AppController {/}:
+2026-02-01 10:16:29 [INFO] Mapped {/, GET} route
+2026-02-01 10:16:29 [INFO] AuthController {/auth}:
+2026-02-01 10:16:29 [INFO] Mapped {/auth/signup, POST} route
+2026-02-01 10:16:29 [INFO] Mapped {/auth/signin, POST} route
+2026-02-01 10:16:29 [INFO] SurveyController {/surveys}:
+2026-02-01 10:16:29 [INFO] Mapped {/surveys/admin, POST} route
+2026-02-01 10:16:29 [INFO] Mapped {/surveys/admin/:id, PATCH} route
+2026-02-01 10:16:29 [INFO] Mapped {/surveys/admin, GET} route
+2026-02-01 10:16:29 [INFO] Mapped {/surveys/admin/:surveyId/fields, POST} route
+2026-02-01 10:16:29 [INFO] Mapped {/surveys/admin/fields/:fieldId, PATCH} route
+2026-02-01 10:16:29 [INFO] Mapped {/surveys/admin/fields/:fieldId, DELETE} route
+2026-02-01 10:16:29 [INFO] Mapped {/surveys/admin/:surveyId/submissions, GET} route
+2026-02-01 10:16:29 [INFO] Mapped {/surveys, GET} route
+2026-02-01 10:16:29 [INFO] Mapped {/surveys/:surveyId/submit, POST} route
+2026-02-01 10:16:29 [INFO] Nest application successfully started
+2026-02-01 10:23:40 [WARN] Signin failed: Invalid credentials (shakibnn350@gmail.com)
+2026-02-01 10:23:40 [ERROR] Signin error for email shakibnn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:154:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-01 10:23:40 [INFO] POST /auth/signin 401 - 127ms
+2026-02-01 10:37:04 [INFO] Database connection is OK: [{"result":2}]
+2026-02-01 10:37:57 [INFO] Database connection is OK: [{"result":2}]
+2026-02-01 10:50:30 [INFO] Database connection is OK: [{"result":2}]
+2026-02-01 10:50:32 [INFO] Database connection is OK: [{"result":2}]
+2026-02-01 10:56:49 [INFO] Database connection is OK: [{"result":2}]
+2026-02-01 10:57:24 [INFO] Database connection is OK: [{"result":2}]
+2026-02-01 22:56:58 [INFO] Database connection is OK: [{"result":2}]
+2026-02-01 22:57:07 [WARN] Signup failed: Email already registered (najmusshakib1997@gmail.com)
+2026-02-01 22:57:07 [ERROR] Signup error for email najmusshakib1997@gmail.com: Email already registered Email already registered
+BadRequestException: Email already registered
+    at AuthService.signup (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:32:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-01 22:57:07 [INFO] POST /auth/signup 400 - 209ms
+2026-02-01 22:57:24 [INFO] New user signed up: najmusshakib@gmail.com (Role: OFFICER)
+2026-02-01 22:57:24 [INFO] POST /auth/signup 201 - 298ms
+2026-02-01 23:31:30 [INFO] New user signed up: s@gmail.com (Role: OFFICER)
+2026-02-01 23:31:30 [INFO] POST /auth/signup 201 - 460ms
+2026-02-01 23:46:16 [WARN] Signin failed: Invalid credentials (shakibnn350@gmail.com)
+2026-02-01 23:46:16 [ERROR] Signin error for email shakibnn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:69:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-01 23:46:16 [INFO] POST /auth/signin 401 - 170ms
+2026-02-01 23:46:24 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-01 23:46:24 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-01 23:46:24 [INFO] POST /auth/signin 201 - 252ms
+2026-02-02 00:18:52 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 00:38:36 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:38:36 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:38:36 [INFO] POST /auth/signin 401 - 529ms
+2026-02-02 00:38:46 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:38:46 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:38:46 [INFO] POST /auth/signin 401 - 155ms
+2026-02-02 00:39:10 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:39:10 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:39:10 [INFO] POST /auth/signin 401 - 187ms
+2026-02-02 00:39:37 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:39:37 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:39:37 [INFO] POST /auth/signin 401 - 186ms
+2026-02-02 00:41:18 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:41:18 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:41:18 [INFO] POST /auth/signin 401 - 279ms
+2026-02-02 00:42:07 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 00:42:58 [INFO] POST /auth/signin 400 - 39ms
+2026-02-02 00:43:11 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:43:11 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:43:11 [INFO] POST /auth/signin 401 - 290ms
+2026-02-02 00:44:35 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:44:35 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:44:35 [INFO] POST /auth/signin 401 - 184ms
+2026-02-02 00:45:49 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:45:49 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:45:49 [INFO] POST /auth/signin 401 - 182ms
+2026-02-02 00:46:53 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:46:53 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:46:53 [INFO] POST /auth/signin 401 - 217ms
+2026-02-02 00:47:28 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 00:47:34 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 00:47:42 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 00:47:52 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 00:48:04 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:48:04 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:77:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:48:04 [INFO] POST /auth/signin 401 - 355ms
+2026-02-02 00:48:30 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:48:30 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:77:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:48:30 [INFO] POST /auth/signin 401 - 182ms
+2026-02-02 00:48:58 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:48:58 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:77:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:48:58 [INFO] POST /auth/signin 401 - 220ms
+2026-02-02 00:49:15 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:49:15 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:77:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:49:15 [INFO] POST /auth/signin 401 - 195ms
+2026-02-02 00:49:26 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:49:26 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:77:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:49:26 [INFO] POST /auth/signin 401 - 203ms
+2026-02-02 00:49:56 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 00:51:00 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:51:00 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:51:01 [INFO] POST /auth/signin 401 - 362ms
+2026-02-02 00:56:09 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:56:09 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:56:09 [INFO] POST /auth/signin 401 - 302ms
+2026-02-02 00:56:50 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:56:50 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:56:50 [INFO] POST /auth/signin 401 - 313ms
+2026-02-02 00:57:29 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 00:57:35 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:57:35 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:77:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:57:35 [INFO] POST /auth/signin 401 - 308ms
+2026-02-02 01:02:23 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 01:03:58 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 01:03:58 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 01:03:58 [INFO] POST /auth/signin 401 - 449ms
+2026-02-02 01:05:17 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 01:05:17 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 01:05:17 [INFO] POST /auth/signin 201 - 204ms
+2026-02-02 01:05:40 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 01:05:40 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 01:05:40 [INFO] POST /auth/signin 201 - 231ms
+2026-02-02 01:06:24 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 01:06:24 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 01:06:24 [INFO] POST /auth/signin 201 - 186ms
+2026-02-02 01:07:27 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 01:07:27 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 01:07:27 [INFO] POST /auth/signin 201 - 193ms
+2026-02-02 01:08:10 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 01:08:12 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 01:08:12 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 01:08:12 [INFO] POST /auth/signin 201 - 348ms
+2026-02-02 01:08:41 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 01:08:41 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 01:08:41 [INFO] POST /auth/signin 201 - 210ms
+2026-02-02 01:09:09 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 01:09:15 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 01:09:15 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 01:09:15 [INFO] POST /auth/signin 201 - 291ms
+2026-02-02 01:09:54 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 01:10:50 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 01:10:50 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 01:10:50 [INFO] POST /auth/signin 201 - 329ms
+2026-02-02 01:11:30 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 01:11:30 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 01:11:30 [INFO] POST /auth/signin 201 - 198ms
+2026-02-02 01:12:46 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 01:12:46 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 01:12:46 [INFO] POST /auth/signin 201 - 183ms
+2026-02-02 01:18:40 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 01:18:40 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 01:18:40 [INFO] POST /auth/signin 401 - 349ms
+2026-02-02 01:22:39 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 01:24:08 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 01:24:11 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 01:24:11 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 01:24:11 [INFO] POST /auth/signin 200 - 277ms
+2026-02-02 09:08:14 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 09:09:58 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 09:09:58 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 09:09:58 [INFO] POST /auth/signin 401 - 509ms
+2026-02-02 09:13:10 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 09:13:10 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 09:13:10 [INFO] POST /auth/signin 401 - 414ms
+2026-02-02 09:13:43 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 09:13:43 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 09:13:43 [INFO] POST /auth/signin 401 - 199ms
+2026-02-02 09:14:47 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 09:14:47 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 09:14:47 [INFO] POST /auth/signin 401 - 233ms
+2026-02-02 09:15:06 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 09:15:06 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 09:15:06 [INFO] POST /auth/signin 401 - 211ms
+2026-02-02 09:15:19 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 09:15:19 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 09:15:19 [INFO] POST /auth/signin 401 - 195ms
+2026-02-02 09:16:22 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 09:16:22 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 09:16:22 [INFO] POST /auth/signin 401 - 206ms
+2026-02-02 09:17:00 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 09:17:00 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 09:17:00 [INFO] POST /auth/signin 401 - 210ms
+2026-02-02 09:17:50 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 09:17:50 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 09:17:50 [INFO] POST /auth/signin 401 - 218ms
+2026-02-02 09:20:24 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 09:20:24 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 09:20:24 [INFO] POST /auth/signin 401 - 220ms
+2026-02-02 10:04:27 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 10:04:27 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 10:04:27 [INFO] POST /auth/signin 200 - 393ms
+2026-02-02 10:19:48 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 10:19:50 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 10:25:20 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 10:50:32 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 10:50:32 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 10:50:32 [INFO] POST /auth/signin 401 - 531ms
+2026-02-02 10:50:39 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 10:50:39 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 10:50:39 [INFO] POST /auth/signin 200 - 158ms
+2026-02-02 10:59:15 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 10:59:15 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 10:59:15 [INFO] POST /auth/signin 200 - 309ms
+2026-02-02 11:06:39 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 11:06:39 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 11:06:39 [INFO] POST /auth/signin 200 - 231ms
+2026-02-02 11:25:33 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 11:50:32 [INFO] POST /surveys/admin 401 - 64ms
+2026-02-02 11:50:38 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 11:50:38 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 11:50:38 [INFO] POST /auth/signin 200 - 403ms
+2026-02-02 11:50:53 [INFO] Survey created by AdminID 3: Customer Feedback Survey two
+2026-02-02 11:50:53 [INFO] POST /surveys/admin 201 - 79ms
+2026-02-02 12:55:17 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 13:04:58 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 13:04:58 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 13:04:58 [INFO] POST /auth/signin 401 - 457ms
+2026-02-02 13:05:03 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 13:05:03 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 13:05:03 [INFO] POST /auth/signin 200 - 148ms
+2026-02-02 13:17:45 [INFO] Survey created by AdminID 3: ABC
+2026-02-02 13:17:45 [INFO] POST /surveys/admin 201 - 238ms
+2026-02-02 13:17:56 [INFO] Survey created by AdminID 3: TTT
+2026-02-02 13:17:56 [INFO] POST /surveys/admin 201 - 27ms
+2026-02-02 13:18:46 [INFO] GET /surveys/admin?page=1&limit=10 401 - 17ms
+2026-02-02 13:18:53 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 13:18:53 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 13:18:53 [INFO] POST /auth/signin 200 - 208ms
+2026-02-02 13:19:06 [INFO] Fetched all surveys, page 1, limit 10
+2026-02-02 13:19:06 [INFO] GET /surveys/admin?page=1&limit=10 200 - 109ms
+2026-02-02 13:21:02 [INFO] GET /surveys?page=1&limit=10 401 - 5ms
+2026-02-02 13:21:10 [INFO] GET /surveys?page=1&limit=10 403 - 8ms
+2026-02-02 13:21:31 [INFO] Fetched submissions for Survey 1, page 1, limit 10
+2026-02-02 13:21:31 [INFO] GET /surveys/admin/1/submissions?page=1&limit=10 200 - 107ms
+2026-02-02 13:40:13 [INFO] JWT token generated for najmusshakib1997@gmail.com
+2026-02-02 13:40:13 [INFO] User signed in successfully: najmusshakib1997@gmail.com (Role: OFFICER)
+2026-02-02 13:40:13 [INFO] POST /auth/signin 200 - 260ms
+2026-02-02 13:40:26 [INFO] Fetched available surveys, page 1, limit 10
+2026-02-02 13:40:26 [INFO] GET /surveys?page=1&limit=10 200 - 51ms
+2026-02-02 13:40:52 [INFO] Fetched submissions for Survey 1, page 1, limit 10
+2026-02-02 13:40:52 [INFO] GET /surveys/admin/1/submissions?page=1&limit=10 200 - 72ms
+2026-02-02 13:47:56 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 13:47:58 [INFO] Fetched all surveys, page 1, limit 10
+2026-02-02 13:47:58 [INFO] GET /surveys/admin?page=1&limit=10 200 - 209ms
+2026-02-02 14:14:27 [INFO] GET /surveys/admin?page=1&limit=10 401 - 156ms
+2026-02-02 14:14:27 [INFO] GET /surveys/admin?page=1&limit=10 401 - 8ms
+2026-02-02 14:14:47 [INFO] GET /surveys/admin?page=1&limit=10 401 - 9ms
+2026-02-02 14:14:47 [INFO] GET /surveys/admin?page=1&limit=10 401 - 12ms
+2026-02-02 14:14:57 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 14:14:57 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 14:14:57 [INFO] POST /auth/signin 200 - 449ms
+2026-02-02 14:15:01 [INFO] Fetched all surveys, page 1, limit 10
+2026-02-02 14:15:01 [INFO] GET /surveys/admin?page=1&limit=10 200 - 73ms
+2026-02-02 14:15:01 [INFO] Fetched all surveys, page 1, limit 10
+2026-02-02 14:15:01 [INFO] GET /surveys/admin?page=1&limit=10 304 - 29ms
+2026-02-02 14:16:30 [INFO] Fetched all surveys, page 1, limit 10
+2026-02-02 14:16:30 [INFO] GET /surveys/admin?page=1&limit=10 304 - 58ms
+2026-02-02 14:43:29 [INFO] Fetched all surveys, page 1, limit 10
+2026-02-02 14:43:29 [INFO] GET /surveys/admin?page=1&limit=10 304 - 136ms
+2026-02-02 14:45:27 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 14:45:29 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 14:52:10 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 14:52:26 [INFO] GET /surveys/admin/1 404 - 16ms
+2026-02-02 14:53:27 [INFO] GET /surveys/1 401 - 8ms
+2026-02-02 14:53:33 [INFO] JWT token generated for najmusshakib1997@gmail.com
+2026-02-02 14:53:33 [INFO] User signed in successfully: najmusshakib1997@gmail.com (Role: OFFICER)
+2026-02-02 14:53:33 [INFO] POST /auth/signin 200 - 404ms
+2026-02-02 14:53:46 [INFO] Survey 1 fetched
+2026-02-02 14:53:46 [INFO] GET /surveys/1 200 - 72ms
+2026-02-02 14:55:27 [INFO] PATCH /surveys/admin/1 401 - 11ms
+2026-02-02 14:55:40 [INFO] PATCH /surveys/admin/1 401 - 3ms
+2026-02-02 14:55:55 [INFO] PATCH /surveys/admin/1 403 - 4ms
+2026-02-02 14:56:38 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 14:56:38 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 14:56:38 [INFO] POST /auth/signin 200 - 270ms
+2026-02-02 14:56:53 [INFO] Survey 1 updated by AdminID 3
+2026-02-02 14:56:53 [INFO] PATCH /surveys/admin/1 200 - 124ms
+2026-02-02 15:19:52 [INFO] GET /surveys/4 401 - 46ms
+2026-02-02 15:21:10 [INFO] GET /surveys/4 401 - 11ms
+2026-02-02 15:21:27 [INFO] GET /surveys/4 401 - 11ms
+2026-02-02 15:21:56 [INFO] GET /surveys/4 401 - 16ms
+2026-02-02 15:23:21 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 15:24:37 [INFO] GET /surveys/4 401 - 18ms
+2026-02-02 15:29:12 [INFO] GET /surveys/4 401 - 11ms
+2026-02-02 15:31:20 [INFO] GET /surveys/4 401 - 6ms
+2026-02-02 15:31:33 [INFO] GET /surveys/4 401 - 5ms
+2026-02-02 15:33:07 [INFO] GET /surveys/4 401 - 6ms
+2026-02-02 15:33:49 [INFO] GET /surveys/4 401 - 8ms
+2026-02-02 15:34:24 [INFO] GET /surveys/4 401 - 4ms
+2026-02-02 15:34:51 [INFO] GET /surveys/4 401 - 4ms
+2026-02-02 15:35:03 [INFO] GET /surveys/4 401 - 11ms
+2026-02-02 15:37:40 [INFO] GET /surveys/4 401 - 10ms
+2026-02-02 15:38:23 [INFO] GET /surveys/4 401 - 6ms
+2026-02-02 15:43:20 [INFO] GET /surveys/4 401 - 21ms
+2026-02-02 15:45:57 [INFO] GET /surveys/4 401 - 12ms
+2026-02-02 15:46:12 [INFO] GET /surveys/4 401 - 11ms
+2026-02-02 15:51:23 [INFO] GET /surveys/4 401 - 12ms
+2026-02-02 15:51:33 [INFO] GET /surveys/4 401 - 2ms
+2026-02-02 15:51:43 [INFO] GET /surveys/4 401 - 5ms
+2026-02-02 15:51:51 [INFO] GET /surveys/4 401 - 6ms
+2026-02-02 15:52:00 [INFO] GET /surveys/4 401 - 2ms
+2026-02-02 15:52:11 [INFO] GET /surveys/4 401 - 4ms
+2026-02-02 15:54:04 [INFO] GET /surveys/4 401 - 7ms
+2026-02-02 15:59:42 [INFO] GET /surveys/admin?page=1&limit=10 401 - 38ms
+2026-02-02 15:59:43 [INFO] GET /surveys/admin?page=1&limit=10 401 - 5ms
+2026-02-02 16:03:54 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 16:03:56 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 16:03:59 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 16:15:34 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 16:22:01 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 16:22:01 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 16:22:01 [INFO] POST /auth/signin 401 - 510ms
+2026-02-02 16:22:08 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 16:22:08 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 16:22:08 [INFO] POST /auth/signin 200 - 187ms
+2026-02-02 16:48:22 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 16:48:27 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 16:48:27 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 16:48:27 [INFO] POST /auth/signin 200 - 331ms
+2026-02-02 16:53:48 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 16:53:49 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 16:53:49 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 16:53:49 [INFO] POST /auth/signin 200 - 309ms
+2026-02-02 16:54:00 [INFO] Fetched all surveys, page 1, limit 10
+2026-02-02 16:54:00 [INFO] GET /surveys/admin?page=1&limit=10 200 - 117ms
+2026-02-02 16:54:00 [INFO] Fetched all surveys, page 1, limit 10
+2026-02-02 16:54:00 [INFO] GET /surveys/admin?page=1&limit=10 304 - 34ms
+2026-02-02 16:54:04 [INFO] Survey 1 fetched
+2026-02-02 16:54:04 [INFO] GET /surveys/1 200 - 25ms
+2026-02-02 16:54:19 [INFO] Survey 1 updated by AdminID 3
+2026-02-02 16:54:19 [INFO] PATCH /surveys/admin/1 200 - 43ms
+2026-02-02 16:54:25 [INFO] Fetched all surveys, page 1, limit 10
+2026-02-02 16:54:25 [INFO] GET /surveys/admin?page=1&limit=10 200 - 44ms
+2026-02-02 16:54:25 [INFO] Fetched all surveys, page 1, limit 10
+2026-02-02 16:54:25 [INFO] GET /surveys/admin?page=1&limit=10 304 - 29ms
+2026-02-02 16:54:32 [INFO] Survey 1 fetched
+2026-02-02 16:54:32 [INFO] GET /surveys/1 200 - 9ms
+2026-02-02 16:54:34 [INFO] Fetched all surveys, page 1, limit 10
+2026-02-02 16:54:34 [INFO] GET /surveys/admin?page=1&limit=10 304 - 35ms
+2026-02-02 16:54:34 [INFO] Fetched all surveys, page 1, limit 10
+2026-02-02 16:54:34 [INFO] GET /surveys/admin?page=1&limit=10 304 - 30ms
+2026-02-02 16:54:37 [INFO] Survey 1 fetched
+2026-02-02 16:54:37 [INFO] GET /surveys/1 200 - 11ms
+2026-02-02 16:54:38 [INFO] Fetched all surveys, page 1, limit 10
+2026-02-02 16:54:38 [INFO] GET /surveys/admin?page=1&limit=10 304 - 34ms
+2026-02-02 16:54:38 [INFO] Fetched all surveys, page 1, limit 10
+2026-02-02 16:54:38 [INFO] GET /surveys/admin?page=1&limit=10 304 - 24ms
+2026-02-02 16:54:40 [INFO] Survey 1 fetched
+2026-02-02 16:54:40 [INFO] GET /surveys/1 200 - 18ms
+2026-02-02 16:54:41 [INFO] Fetched all surveys, page 1, limit 10
+2026-02-02 16:54:41 [INFO] GET /surveys/admin?page=1&limit=10 304 - 29ms
+2026-02-02 16:54:41 [INFO] Fetched all surveys, page 1, limit 10
+2026-02-02 16:54:41 [INFO] GET /surveys/admin?page=1&limit=10 304 - 29ms
+2026-02-02 16:54:44 [INFO] Survey 1 fetched
+2026-02-02 16:54:44 [INFO] GET /surveys/1 200 - 17ms
+2026-02-02 16:54:45 [INFO] Fetched all surveys, page 1, limit 10
+2026-02-02 16:54:45 [INFO] GET /surveys/admin?page=1&limit=10 304 - 26ms
+2026-02-02 16:54:45 [INFO] Fetched all surveys, page 1, limit 10
+2026-02-02 16:54:45 [INFO] GET /surveys/admin?page=1&limit=10 304 - 19ms
+2026-02-02 16:57:52 [INFO] Fetched all surveys, page 1, limit 10
+2026-02-02 16:57:52 [INFO] GET /surveys/admin?page=1&limit=10 304 - 55ms
+2026-02-02 16:58:25 [INFO] JWT token generated for najmusshakib1997@gmail.com
+2026-02-02 16:58:25 [INFO] User signed in successfully: najmusshakib1997@gmail.com (Role: OFFICER)
+2026-02-02 16:58:25 [INFO] POST /auth/signin 200 - 160ms
+2026-02-02 18:29:40 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 18:35:58 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 18:36:02 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 18:36:02 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 18:36:02 [INFO] POST /auth/signin 200 - 408ms
+2026-02-02 18:51:11 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 18:51:11 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 18:51:11 [INFO] POST /auth/signin 200 - 366ms
+2026-02-02 18:53:51 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 18:53:51 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 18:53:51 [INFO] POST /auth/signin 200 - 182ms
+2026-02-02 18:56:25 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 18:56:30 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 18:56:30 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 18:56:30 [INFO] POST /auth/signin 200 - 286ms
+2026-02-02 18:56:34 [INFO] Fetched all surveys, page 1, limit 10
+2026-02-02 18:56:34 [INFO] GET /surveys/admin?page=1&limit=10 304 - 112ms
+2026-02-02 18:56:34 [INFO] Fetched all surveys, page 1, limit 10
+2026-02-02 18:56:34 [INFO] GET /surveys/admin?page=1&limit=10 304 - 19ms
+2026-02-02 18:56:41 [INFO] Fetched all surveys, page 1, limit 10
+2026-02-02 18:56:41 [INFO] GET /surveys/admin?page=1&limit=10 304 - 19ms
+2026-02-02 18:56:41 [INFO] Fetched all surveys, page 1, limit 10
+2026-02-02 18:56:41 [INFO] GET /surveys/admin?page=1&limit=10 304 - 20ms
+2026-02-02 19:19:57 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 19:19:57 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 19:19:57 [INFO] POST /auth/signin 200 - 369ms
+2026-02-02 19:22:58 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 19:22:58 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 19:22:58 [INFO] POST /auth/signin 200 - 340ms
+2026-02-02 19:29:11 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 19:29:11 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 19:29:11 [INFO] POST /auth/signin 200 - 272ms
+2026-02-02 19:52:15 [INFO] POST /surveys/admin/1/fields 401 - 86ms
+2026-02-02 19:52:23 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 19:52:23 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 19:52:23 [INFO] POST /auth/signin 200 - 256ms
+2026-02-02 19:52:43 [INFO] Field added to Survey 1: How satisfied are you?
+2026-02-02 19:52:43 [INFO] POST /surveys/admin/1/fields 201 - 339ms
+2026-02-02 20:09:50 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 20:09:52 [INFO] Database connection is OK: [{"result":2}]
+2026-02-02 20:10:04 [INFO] GET /surveys/admin?page=1&limit=50 401 - 22ms
+2026-02-02 20:12:19 [INFO] GET /surveys/admin?page=1&limit=50 401 - 6ms
+2026-02-02 20:15:07 [INFO] GET /surveys/admin?page=1&limit=50 401 - 42ms
+2026-02-02 20:15:51 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 20:15:51 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 20:15:51 [INFO] POST /auth/signin 200 - 573ms
+2026-02-02 20:15:55 [INFO] Fetched all surveys, page 1, limit 50
+2026-02-02 20:15:55 [INFO] GET /surveys/admin?page=1&limit=50 200 - 106ms
+2026-02-02 20:19:23 [INFO] Fetched all surveys, page 1, limit 50
+2026-02-02 20:19:23 [INFO] GET /surveys/admin?page=1&limit=50 200 - 149ms
+2026-02-02 20:20:21 [INFO] Field added to Survey 3: Hello Level
+2026-02-02 20:20:21 [INFO] POST /surveys/admin/3/fields 201 - 371ms
+2026-02-02 20:20:47 [INFO] JWT token generated for shakibn350@gmail.com
+2026-02-02 20:20:47 [INFO] User signed in successfully: shakibn350@gmail.com (Role: ADMIN)
+2026-02-02 20:20:47 [INFO] POST /auth/signin 200 - 182ms
+2026-02-02 20:21:01 [INFO] Fetched all surveys, page 1, limit 10
+2026-02-02 20:21:01 [INFO] GET /surveys/admin?page=1&limit=10 200 - 59ms
+2026-02-02 20:21:58 [INFO] Field added to Survey 4: Vi
+2026-02-02 20:21:58 [INFO] POST /surveys/admin/4/fields 201 - 51ms
+2026-02-02 20:22:04 [INFO] Fetched all surveys, page 1, limit 10
+2026-02-02 20:22:04 [INFO] GET /surveys/admin?page=1&limit=10 200 - 28ms
+2026-02-02 20:22:28 [INFO] Field added to Survey 4: Hello Level
+2026-02-02 20:22:28 [INFO] POST /surveys/admin/4/fields 201 - 32ms
+2026-02-02 20:22:33 [INFO] Fetched all surveys, page 1, limit 10
+2026-02-02 20:22:33 [INFO] GET /surveys/admin?page=1&limit=10 200 - 25ms
+2026-02-02 20:31:56 [INFO] JWT token generated for najmusshakib1997@gmail.com
+2026-02-02 20:31:56 [INFO] User signed in successfully: najmusshakib1997@gmail.com (Role: OFFICER)
+2026-02-02 20:31:56 [INFO] POST /auth/signin 200 - 222ms

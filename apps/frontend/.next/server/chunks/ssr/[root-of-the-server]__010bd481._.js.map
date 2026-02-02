@@ -1,0 +1,1 @@
+{"version":3,"sources":["../../../../../../apps/frontend/src/app/dashboard/admin/page.tsx"],"sourcesContent":["export default function AdminDashboard() {\r\n  return (\r\n    <div className=\"flex justify-center items-center\">Admin Dashboard</div>\r\n  );\r\n}\r\n"],"names":[],"mappings":"2YAAe,SAAS,IACtB,MACE,CAAA,EAAA,EAAA,GAAA,EAAC,MAAA,CAAI,UAAU,4CAAmC,mBAEtD"}

@@ -1,0 +1,3 @@
+module.exports=[93695,(a,b,c)=>{b.exports=a.x("next/dist/shared/lib/no-fallback-error.external.js",()=>require("next/dist/shared/lib/no-fallback-error.external.js"))},69086,a=>{a.n(a.i(38279))},55214,a=>{a.n(a.i(63232))},22272,a=>{a.n(a.i(24756))},30944,a=>{a.n(a.i(28381))},9129,a=>{a.n(a.i(11872))},35995,a=>{a.n(a.i(70559))},22092,a=>{"use strict";var b=a.i(23554);function c(){return(0,b.jsx)("div",{className:"flex justify-center items-center",children:"Officer Dashboard"})}a.s(["default",()=>c])}];
+
+//# sourceMappingURL=%5Broot-of-the-server%5D__5fff0c6c._.js.map

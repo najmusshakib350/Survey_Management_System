@@ -1,0 +1,124 @@
+[00:00:02.077] Server  LOG     ✓ Ready in 1627ms
+[00:00:03.509] Server  WARN    [next-auth][warn][NEXTAUTH_URL] "\nhttps://next-auth.js.org/warnings#nextauth_url"
+[00:00:04.747] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:07.226] Server  WARN    [next-auth][warn][NEXTAUTH_URL] "\nhttps://next-auth.js.org/warnings#nextauth_url"
+[00:00:13.021] Server  LOG     ○ Compiling /dashboard/admin/field/create ...
+[00:00:15.160] Server  ERROR   Failed to fetch surveys: AxiosError: Request failed with status code 401
+[00:02:05.856] Server  LOG     ✓ Compiled in 730ms
+[00:02:29.256] Server  LOG     ✓ Compiled in 55ms
+[00:02:29.544] Server  WARN    [next-auth][warn][NEXTAUTH_URL] "\nhttps://next-auth.js.org/warnings#nextauth_url"
+[00:02:29.608] Server  ERROR   Failed to fetch surveys: AxiosError: Request failed with status code 401
+[00:02:29.623] Server  ERROR   ReferenceError: window is not defined
+[00:02:29.628] Server  ERROR   ⨯ "unhandledRejection:" ReferenceError: window is not defined
+[00:02:29.640] Server  ERROR   ⨯ "unhandledRejection: " ReferenceError: window is not defined
+[00:05:17.870] Server  WARN    [next-auth][warn][NEXTAUTH_URL] "\nhttps://next-auth.js.org/warnings#nextauth_url"
+[00:05:17.979] Server  ERROR   Failed to fetch surveys: AxiosError: Request failed with status code 401
+[00:05:17.992] Server  ERROR   ReferenceError: window is not defined
+[00:05:17.997] Server  ERROR   ⨯ "unhandledRejection:" ReferenceError: window is not defined
+[00:05:18.002] Server  ERROR   ⨯ "unhandledRejection: " ReferenceError: window is not defined
+[00:05:20.859] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:55.886] Server  LOG     ✓ Compiled in 57ms
+[00:06:06.193] Server  WARN    [next-auth][warn][NEXTAUTH_URL] "\nhttps://next-auth.js.org/warnings#nextauth_url"
+[00:09:09.127] Server  LOG     ✓ Compiled in 109ms
+[00:09:09.516] Browser ERROR   uncaughtError: ReferenceError: Box is not defined
+[00:09:32.090] Server  LOG     ✓ Compiled in 576ms
+[00:09:32.108] Server  WARN    ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:09:33.159] Server  WARN    [next-auth][warn][NEXTAUTH_URL] "\nhttps://next-auth.js.org/warnings#nextauth_url"
+[00:09:34.925] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:09:35.796] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <SegmentViewNode type="page" pagePath="/apps/fron...">
+      <SegmentTrieNode>
+      <AdminAddFieldPage>
+        <div className="p-6">
+          <AddFieldForm serverSurveys={[...]}>
+            <div className="max-w-md m...">
+              <h2>
+              <Formik initialValues={{surveyId:"4", ...}} validationSchema={{type:"object", ...}} ...>
+                <Form className="space-y-4">
+                  <form onSubmit={function useEventCallback.useCallback} ref={null} ...>
+                    <Box>
+                    ...
+                      <OutlinedInput aria-describedby={undefined} autoComplete={undefined} autoFocus={false} ...>
+                        <InputBase slots={{root:{...}, ...}} slotProps={{}} renderSuffix={function renderSuffix} ...>
+                          <GlobalStylesWrapper>
+                          <MuiOutlinedInput-root ref={null} onClick={function handleClick} ...>
+                            <Insertion>
+                            <div onClick={function handleClick} className="MuiInputBa...">
+                              <MuiOutlinedInput-input aria-invalid={false} aria-describedby={undefined} ...>
+                                <Insertion>
+                                <input
+                                  aria-invalid={false}
+                                  aria-describedby={undefined}
+                                  autoComplete={undefined}
+                                  autoFocus={false}
+                                  defaultValue={undefined}
+                                  disabled={false}
+                                  id="_R_aainebn5rknel5rlb_"
+                                  onAnimationStart={function handleAutoFill}
+                                  name="label"
+                                  placeholder={undefined}
+                                  readOnly={undefined}
+                                  required={false}
+                                  rows={undefined}
+                                  value=""
+                                  onKeyDown={undefined}
+                                  onKeyUp={undefined}
+                                  type="text"
+                                  className="MuiInputBase-input MuiOutlinedInput-input css-16wblaj-MuiInputBase-input-..."
+                                  onBlur={function handleBlur}
+                                  onChange={function handleChange}
+                                  onFocus={function handleFocus}
+                                  ref={function useForkRef.useMemo}
+-                                 fdprocessedid="473k3s"
+                                >
+                              ...
+                    <Box>
+                    <Input>
+                    <Button type="submit" loading={false}>
+                      <Button fullWidth={true} variant="contained" onClick={undefined} disabled={false} type="submit" ...>
+                        <MuiButton-root ownerState={{fullWidth:true, ...}} className="MuiButton-..." component="button" ...>
+                          <Insertion>
+                          <ButtonBase className="MuiButton-..." component="button" disabled={null} focusRipple={true} ...>
+                            <MuiButtonBase-root as="button" className="MuiButtonB..." ownerState={{...}} ...>
+                              <Insertion>
+                              <button
+                                className="MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-containedPr..."
+                                onBlur={function useEventCallback.useRef}
+                                onClick={undefined}
+                                onContextMenu={function useEventCallback.useRef}
+                                onFocus={function useEventCallback.useRef}
+                                onKeyDown={function useEventCallback.useRef}
+                                onKeyUp={function useEventCallback.useRef}
+                                onMouseDown={function useEventCallback.useRef}
+                                onMouseLeave={function useEventCallback.useRef}
+                                onMouseUp={function useEventCallback.useRef}
+                                onDragLeave={function useEventCallback.useRef}
+                                onTouchEnd={function useEventCallback.useRef}
+                                onTouchMove={function useEventCallback.useRef}
+                                onTouchStart={function useEventCallback.useRef}
+                                tabIndex={0}
+                                type="submit"
+                                disabled={null}
+                                id={undefined}
+                                ref={function useForkRef.useMemo}
+-                               fdprocessedid="uchn8q"
+                              >
+              ...
+    ...
+
+[00:19:47.947] Server  LOG     ✓ Compiled in 376ms
+[00:21:16.548] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:22:08.506] Server  WARN    [next-auth][warn][NEXTAUTH_URL] "\nhttps://next-auth.js.org/warnings#nextauth_url"
+[00:22:13.940] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold

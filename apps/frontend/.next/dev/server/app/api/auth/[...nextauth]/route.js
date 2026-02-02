@@ -1,0 +1,12 @@
+var R=require("../../../../chunks/[turbopack]_runtime.js")("server/app/api/auth/[...nextauth]/route.js")
+R.c("server/chunks/fb4c9_next_943a5cb7._.js")
+R.c("server/chunks/49664_next-auth_fb8460cc._.js")
+R.c("server/chunks/f11db_openid-client_46845d9a._.js")
+R.c("server/chunks/0bcc7_jose_dist_node_cjs_bfaa3e8a._.js")
+R.c("server/chunks/da3a9_axios_lib_c3c42b9b._.js")
+R.c("server/chunks/d3791_mime-db_f3644ff8._.js")
+R.c("server/chunks/6063a__pnpm_0d941395._.js")
+R.c("server/chunks/[root-of-the-server]__b0ddb1a7._.js")
+R.c("server/chunks/36340__next-internal_server_app_api_auth_[___nextauth]_route_actions_d2c1c834.js")
+R.m("[project]/apps/frontend/node_modules/.pnpm/next@16.1.6_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/apps/frontend/src/app/api/auth/[...nextauth]/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)")
+module.exports=R.m("[project]/apps/frontend/node_modules/.pnpm/next@16.1.6_react-dom@19.2.3_react@19.2.3__react@19.2.3/node_modules/next/dist/esm/build/templates/app-route.js { INNER_APP_ROUTE => \"[project]/apps/frontend/src/app/api/auth/[...nextauth]/route.ts [app-route] (ecmascript)\" } [app-route] (ecmascript)").exports

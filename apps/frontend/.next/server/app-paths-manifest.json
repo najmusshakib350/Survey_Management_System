@@ -1,0 +1,16 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/auth/[...nextauth]/route": "app/api/auth/[...nextauth]/route.js",
+  "/api/auth/logout/route": "app/api/auth/logout/route.js",
+  "/auth/sign-in/page": "app/auth/sign-in/page.js",
+  "/auth/sign-up/page": "app/auth/sign-up/page.js",
+  "/dashboard/admin/field/create/page": "app/dashboard/admin/field/create/page.js",
+  "/dashboard/admin/page": "app/dashboard/admin/page.js",
+  "/dashboard/admin/survey/create/page": "app/dashboard/admin/survey/create/page.js",
+  "/dashboard/admin/survey/edit/[id]/page": "app/dashboard/admin/survey/edit/[id]/page.js",
+  "/dashboard/admin/survey/page": "app/dashboard/admin/survey/page.js",
+  "/dashboard/officer/page": "app/dashboard/officer/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/page": "app/page.js"
+}

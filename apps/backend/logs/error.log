@@ -1,0 +1,219 @@
+2026-02-01 10:23:40 [WARN] Signin failed: Invalid credentials (shakibnn350@gmail.com)
+2026-02-01 10:23:40 [ERROR] Signin error for email shakibnn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:154:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-01 22:57:07 [WARN] Signup failed: Email already registered (najmusshakib1997@gmail.com)
+2026-02-01 22:57:07 [ERROR] Signup error for email najmusshakib1997@gmail.com: Email already registered Email already registered
+BadRequestException: Email already registered
+    at AuthService.signup (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:32:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-01 23:46:16 [WARN] Signin failed: Invalid credentials (shakibnn350@gmail.com)
+2026-02-01 23:46:16 [ERROR] Signin error for email shakibnn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:69:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:38:36 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:38:36 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:38:46 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:38:46 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:39:10 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:39:10 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:39:37 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:39:37 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:41:18 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:41:18 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:43:11 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:43:11 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:44:35 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:44:35 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:45:49 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:45:49 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:46:53 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:46:53 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:48:04 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:48:04 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:77:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:48:30 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:48:30 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:77:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:48:58 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:48:58 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:77:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:49:15 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:49:15 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:77:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:49:26 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:49:26 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:77:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:51:00 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:51:00 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:56:09 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:56:09 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:56:50 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:56:50 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 00:57:35 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 00:57:35 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:77:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 01:03:58 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 01:03:58 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 01:18:40 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 01:18:40 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 09:09:58 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 09:09:58 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 09:13:10 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 09:13:10 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 09:13:43 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 09:13:43 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 09:14:47 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 09:14:47 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 09:15:06 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 09:15:06 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 09:15:19 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 09:15:19 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 09:16:22 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 09:16:22 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 09:17:00 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 09:17:00 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 09:17:50 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 09:17:50 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 09:20:24 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 09:20:24 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 10:50:32 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 10:50:32 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 13:04:58 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 13:04:58 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17
+2026-02-02 16:22:01 [WARN] Signin failed: Invalid credentials (shakibn350@gmail.com)
+2026-02-02 16:22:01 [ERROR] Signin error for email shakibn350@gmail.com: Invalid credentials Invalid credentials
+UnauthorizedException: Invalid credentials
+    at AuthService.signin (E:\Application Code\Innospace\apps\backend\src\auth\auth.service.ts:75:15)
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-execution-context.js:46:28
+    at async E:\Application Code\Innospace\node_modules\.pnpm\@nestjs+core@11.1.12_@nestj_cbe7cfc41de5bef826b769e633ad1837\node_modules\@nestjs\core\router\router-proxy.js:9:17

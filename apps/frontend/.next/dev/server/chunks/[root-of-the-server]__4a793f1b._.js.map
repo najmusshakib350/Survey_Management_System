@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 46, "column": 0}, "map": {"version":3,"sources":["file:///E:/Application%20Code/Innospace/apps/frontend/src/app/api/auth/logout/route.ts"],"sourcesContent":["import { cookies } from \"next/headers\";\r\nimport { NextResponse } from \"next/server\";\r\n\r\nexport async function GET() {\r\n  const cookieStore = await cookies();\r\n  cookieStore.delete(\"next-auth.session-token\");\r\n  return NextResponse.redirect(\r\n    new URL(\"/auth/sign-in\", process.env.NEXT_PUBLIC_APP_URL),\r\n  );\r\n}\r\n"],"names":[],"mappings":";;;;AAAA;AACA;;;AAEO,eAAe;IACpB,MAAM,cAAc,MAAM,IAAA,+RAAO;IACjC,YAAY,MAAM,CAAC;IACnB,OAAO,mSAAY,CAAC,QAAQ,CAC1B,IAAI,IAAI;AAEZ"}}]
+}
